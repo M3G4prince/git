@@ -283,12 +283,13 @@ docker compose exec web ls -l /usr/share/nginx/html
 
 ## 六、GitHub 提交
 
-本地仓库已完成 3 次提交：
+本地仓库已完成 4 次提交：
 
 ```text
 feat: add personal homepage
 build: add Dockerfile and Nginx proxy
 docs: add Compose setup and deployment notes
+fix: update grade to 2026
 ```
 
 公开仓库地址：
